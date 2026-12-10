@@ -1,4 +1,3 @@
-# bot.py
 import os
 import logging
 from dotenv import load_dotenv
@@ -287,7 +286,3 @@ async def stats(message: Message):
 async def main():
     db.init_db()
     await dp.start_polling(bot)
-
-if __name__ == "__main__":
-    import asyncio
-    asyncio.run(main())
